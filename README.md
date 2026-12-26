@@ -20,11 +20,11 @@ The basic tool for converting a physical size into what the observer sees was th
 
 $$\theta\,[\mathrm{arcsec}]=\frac{s\,[\mathrm{AU}]}{d\,[\mathrm{pc}]}$$
 
-Applying it gives the angular scale of the whole problem. The Sun-Earth separation of 1 AU appears as $747\,\mathrm{mas}$, which is not tiny by the standards of modern telescopes. The Earth-Moon distance shrinks to only $1.92\,\mathrm{mas}$. The Sun has an angular diameter of $6.95\,\mathrm{mas}$, the Earth of $0.064\,\mathrm{mas}$ and the Moon of $0.017\,\mathrm{mas}$, so both planetary bodies are point sources for any conceivable instrument.
+Applying it gives the angular scale of the whole problem. The Sun-Earth separation of $1\,\mathrm{AU}$ appears as $747\,\mathrm{mas}$, which is not tiny by the standards of modern telescopes. The Earth-Moon distance shrinks to only $1.92\,\mathrm{mas}$. The Sun has an angular diameter of $6.95\,\mathrm{mas}$, the Earth of $0.064\,\mathrm{mas}$ and the Moon of $0.017\,\mathrm{mas}$, so both planetary bodies are point sources for any conceivable instrument.
 
 | Object | Size | Angle seen from Alpha Centauri |
 |---|---|---|
-| Sun-Earth distance | 1 AU | $747\,\mathrm{mas}$ |
+| Sun-Earth distance | $1\,\mathrm{AU}$ | $747\,\mathrm{mas}$ |
 | Earth-Moon distance (mean) | $384\,400\,\mathrm{km}$ | $1.92\,\mathrm{mas}$ |
 | Sun (diameter) | $1.39\times10^6\,\mathrm{km}$ | $6.95\,\mathrm{mas}$ |
 | Earth (diameter) | $12\,742\,\mathrm{km}$ | $0.064\,\mathrm{mas}$ |
@@ -104,13 +104,13 @@ Evaluated at the position of the Earth ($747\,\mathrm{mas}$) for an ideal circul
 
 | Telescope | $x'$ at $747\,\mathrm{mas}$ | Halo | $\mathrm{Halo}/c_{\mathrm{Earth}}$ |
 |---|---|---|---|
-| HST, 550 nm | $15.8$ | $1.0\times10^{-5}$ | $\sim2\times10^4$ |
-| ELT, 550 nm | $257$ | $2.4\times10^{-9}$ | $\sim5$ |
-| ELT, 1.6 μm | $88$ | $6.0\times10^{-8}$ | $\sim10^2$ |
+| HST, $550\,\mathrm{nm}$ | $15.8$ | $1.0\times10^{-5}$ | $\sim2\times10^4$ |
+| ELT, $550\,\mathrm{nm}$ | $257$ | $2.4\times10^{-9}$ | $\sim5$ |
+| ELT, $1.6\,\mu\mathrm{m}$ | $88$ | $6.0\times10^{-8}$ | $\sim10^2$ |
 
 Even a perfect large telescope therefore needs a coronagraph, an instrument that suppresses the starlight before it reaches the detector. In real instruments the limit comes from speckles, obstructions and wavefront errors rather than from ideal diffraction. To place the Earth in context, a review of adaptive optics for high-contrast imaging (Milli 2017) quotes performances of order $10^{-5}$ at $0.5''$ and $<10^{-6}$ at a few resolution elements for ground-based systems, which is treated as an order of magnitude. 
 
-The Roman Coronagraph Instrument has a $10^{-7}$ flux-ratio detection limit (5σ, single band) at $575\,\mathrm{nm}$ and $6$–$9\,\lambda/D$ for stars of $V\sim5$. Imaging an Earth twin requires $10^{-10}$ or better, which is the requirement of the HabEx study (HabEx, Gaudi 2018), and the Habitable Worlds Observatory is expected to need a similar level.
+The Roman Coronagraph Instrument has a $10^{-7}$ flux-ratio detection limit ($5\sigma$, single band) at $575\,\mathrm{nm}$ and $6$–$9\,\lambda/D$ for stars of $V\sim5$. Imaging an Earth twin requires $10^{-10}$ or better, which is the requirement of the HabEx study (HabEx, Gaudi 2018), and the Habitable Worlds Observatory is expected to need a similar level.
 
 ## Photon flux and instrumental limitations
 A different question is whether the planet sends enough photons to be measured at all. The number of photons detected from a source of apparent magnitude $m$ is
@@ -184,7 +184,7 @@ $$N=\left[\frac{(S/N)\sigma}{\delta}\right]^2$$
 
 The script adopts $S/N\geq7$ and at least 3 transits, so that the periodicity can be confirmed. The noise was assumed to be $10$–$20\,\mathrm{ppm}$, typical of solar-type stars on the time scale of a transit (Koch 2010). It is dominated by the intrinsic variability of the star and not by photon noise, which is why a larger telescope does not simply solve the problem. The resulting numbers of transits, for the Earth and for the Moon (whose depth is only $6.2\,\mathrm{ppm}$) are:
 
-| σ (ppm/6.5 h) | Earth | Moon ($\delta=6.2\,\mathrm{ppm}$) |
+| $\sigma$ ($\mathrm{ppm}/6.5\,\mathrm{h}$) | Earth | Moon ($\delta=6.2\,\mathrm{ppm}$) |
 |---|---|---|
 | $10$ | $3$ | $126$ |
 | $15$ | $3$ | $284$ |
@@ -219,12 +219,12 @@ The Earth stands above the noise already in a single transit, and the three tran
 ## Indirect detection methods
 Two further methods detect a planet without seeing it, both based on the fact that star and planet orbit their common barycentre. The star describes an orbit of radius $r=\frac{am}{M+m}$ and, by conservation of momentum, moves with speed $v_{\star}=v_{\mathrm{planet}}\frac{m}{M}$. This produces a periodic Doppler shift of the stellar lines (radial velocity method) and a periodic displacement of the star on the sky (astrometry). Both scale with the mass ratio, which is tiny for the Earth.
 
-| Planet | m/M | Radial velocity | Astrometric displacement at 1.338 pc |
+| Planet | m/M | Radial velocity | Astrometric displacement at $1.338\,\mathrm{pc}$ |
 |---|---|---|---|
 | Earth | $3.0\times10^{-6}$ | $0.09\,\mathrm{m\,s^{-1}}$ | $2.2\,\mu\mathrm{as}$ |
-| Jupiter (5.2 AU) | $9.5\times10^{-4}$ | $12.5\,\mathrm{m\,s^{-1}}$ | $3.7\,\mathrm{mas}$ |
+| Jupiter ($5.2\,\mathrm{AU}$) | $9.5\times10^{-4}$ | $12.5\,\mathrm{m\,s^{-1}}$ | $3.7\,\mathrm{mas}$ |
 
-An Earth twin induces 0.09 m/s and 2.2 μas, both far below current capabilities. Jupiter would be easily found, since 12.5 m/s and 3.7 mas are routine for modern spectrographs and astrometry. Over its period of $11.86\,\mathrm{yr}$ it would also produce a transit of depth $1.06\%$ ($R_{\mathrm{Jupiter}}=71\,492\,\mathrm{km}$) lasting about 30 h, though with a probability of only $\frac{R_{\odot}}{a_{\mathrm{Jupiter}}}=0.09\%$. The Sun-Jupiter barycentre lies just outside the Sun, at $1.07\,R_{\odot}$ from its centre. In practice, an observer at Alpha Centauri would learn of the existence of the Solar System through Jupiter before detecting the Earth.
+An Earth twin induces $0.09\,\mathrm{m\s^{-1}}$ and $2.2\,\mu\mathrm{as}$, both far below current capabilities. Jupiter would be easily found, since $12.5\,\mathrm{m\s^{-1}}$ and $3.7\,\mathrm{mas}$ are routine for modern spectrographs and astrometry. Over its period of $11.86\,\mathrm{yr}$ it would also produce a transit of depth $1.06\%$ ($R_{\mathrm{Jupiter}}=71\,492\,\mathrm{km}$) lasting about $30\,\mathrm{h}$, though with a probability of only $\frac{R_{\odot}}{a_{\mathrm{Jupiter}}}=0.09\%$. The Sun-Jupiter barycentre lies just outside the Sun, at $1.07\,R_{\odot}$ from its centre. In practice, an observer at Alpha Centauri would learn of the existence of the Solar System through Jupiter before detecting the Earth.
 
 ## The Earth-Moon system
 The Moon is the hardest object of the problem for three reasons that add up: it is very close to the Earth ($1.92\,\mathrm{mas}$), it is small, and it is dark. Each method fails in a different way.
@@ -243,7 +243,7 @@ This is the transit timing variation (TTV). The difficulty is the precision with
 
 $$\sigma_t\sim\frac{T}{Q}\sqrt{\frac{\tau}{2T}}$$
 
-where $Q$ is the total signal-to-noise ratio of the transit. With $T=780\,\mathrm{min}$, $\tau=7\,\mathrm{min}$ and $Q=6$–$12$, $\sigma_t$ is $4.4$–$8.8\,\mathrm{min}$, larger than the 2.6 min signal. Detecting a sinusoid of amplitude $A$ at $S/N=5$ then requires
+where $Q$ is the total signal-to-noise ratio of the transit. With $T=780\,\mathrm{min}$, $\tau=7\,\mathrm{min}$ and $Q=6$–$12$, $\sigma_t$ is $4.4$–$8.8\,\mathrm{min}$, larger than the $2.6\,\mathrm{min}$ signal. Detecting a sinusoid of amplitude $A$ at $S/N=5$ then requires
 
 $$N\sim2\left(\frac{5\sigma_t}{A}\right)^2\sim140\text{–}570\,\mathrm{transits}$$
 
@@ -254,7 +254,7 @@ Finally, mutual events, in which the Moon passes in front of or behind the Earth
 | Method | Signal | Required | Verdict |
 |---|---|---|---|
 | Moon transit | $6.2\,\mathrm{ppm}$ | $126$–$504\,\mathrm{transits}$ | not feasible |
-| Earth TTV | 157 s | $\sim140$–$570\,\mathrm{transits}$ | not feasible |
+| Earth TTV | $157\,\mathrm{s} | $\sim140$–$570\,\mathrm{transits}$ | not feasible |
 | Reflected light | $1.6\times10^{-11}$ | contrast $10^{-11}$ at $1.92\,\mathrm{mas}$ | not feasible today |
 | Mutual events | $1.92\,\mathrm{mas}$ | windows of $1.4\,\mathrm{yr}$ | not feasible today |
 
@@ -269,7 +269,7 @@ The second claim is that albedo and reflected light reveal the Moon. In principl
 |---|---|
 | Earth transit | $84\,\mathrm{ppm}$ |
 | Moon transit | $6.2\,\mathrm{ppm}$ |
-| Earth thermal emission (10 μm) | $0.084\,\mathrm{ppm}$ |
+| Earth thermal emission ($10\,\mu\mathrm{m}$) | $0.084\,\mathrm{ppm}$ |
 | Earth reflected light (full phase) | $\sim5\times10^{-4}\,\mathrm{ppm}$ |
 | Moon reflected light (full phase) | $1.6\times10^{-5}\,\mathrm{ppm}$ |
 
@@ -304,7 +304,7 @@ b_{\mathrm{app}}&=a_{\mathrm{app}}\lvert\sin\beta\rvert=0.506''
 \end{aligned}
 $$
 
-The ellipse has an axis ratio $\frac{b_{\mathrm{app}}}{a_{\mathrm{app}}}=0.68$ and is covered once a year. The minus sign in $y$ fixes the sense of rotation: on these axes the motion is clockwise, as the script confirms numerically by projecting a counter-clockwise orbit about the ecliptic pole onto the sky axes. In the ideal edge-on case $\beta=0$ the ellipse collapses into a segment of length $2a_{\mathrm{app}}=1.49''$, along which the Earth oscillates back and forth. In the real geometry the Earth always stays between $0.506''$ and $0.747''$ from the Sun, so there is neither a transit nor an occultation.
+The ellipse has an axis ratio $\frac{b_{\mathrm{app}}}{a_{\mathrm{app}}}=0.68$ and is covered once a year. The minus sign in $y$ fixes the sense of rotation: on these axes the motion is clockwise, as a numerical check shows by projecting a counter-clockwise orbit about the ecliptic pole onto the sky axes. In the ideal edge-on case $\beta=0$ the ellipse collapses into a segment of length $2a_{\mathrm{app}}=1.49''$, along which the Earth oscillates back and forth. In the real geometry the Earth always stays between $0.506''$ and $0.747''$ from the Sun, so there is neither a transit nor an occultation.
 
 Second, the relative motion of the two stellar systems. The total proper motion is 
 
@@ -352,15 +352,15 @@ $$
 \frac{\Delta F}{F}=\frac{2\pi R_{\oplus}\,\Delta h}{\pi R_{\odot}^2}=\frac{2R_{\oplus}\,\Delta h}{R_{\odot}^2}=0.0263\,\mathrm{ppm}\times\Delta h\,[\mathrm{km}]
 $$
 
-For $\Delta h$ equal to one scale height ($7.3\,\mathrm{km}$) the signal is $0.19\,\mathrm{ppm}$. For the strongest $\mathrm{O_2}$ absorption, whose effective height is about 27 km (Bétrémieux & Kaltenegger 2013), it is about 0.7 ppm. Refraction in the lower atmosphere further prevents the deepest layers from being probed.
+For $\Delta h$ equal to one scale height ($7.3\,\mathrm{km}$) the signal is $0.19\,\mathrm{ppm}$. For the strongest $\mathrm{O_2}$ absorption, whose effective height is about $27\,\mathrm{km}$ (Bétrémieux & Kaltenegger 2013), it is about $0.7\,\mathrm{ppm}$. Refraction in the lower atmosphere further prevents the deepest layers from being probed.
 
-To see whether such a signal is within reach, an idealised estimate was made for an ELT limited only by photon noise. The flux of the Sun is about $5.8\times10^{12}\,\mathrm{photons\,s^{-1}}$, so one transit of 13 h collects about $2.7\times10^{17}$ photons, or about $2.7\times10^{16}$ with a total efficiency of 10%. With a spectral resolution $R=10^5$ over 300 nm there are about $4\times10^4$ resolution elements, each with a photon noise of about $1.2\,\mathrm{ppm}$. Over the $\mathrm{O_2}$ band (about 3 nm, about 400 elements) the noise drops to about $0.06\,\mathrm{ppm}$, against a signal of about 0.7 ppm, so $S/N\sim12$ per transit, if photon noise were the only noise.
+To see whether such a signal is within reach, an idealised estimate was made for an ELT limited only by photon noise. The flux of the Sun is about $5.8\times10^{12}\,\mathrm{photons\,s^{-1}}$, so one transit of $13\,\mathrm{h}$ collects about $2.7\times10^{17}$ photons, or about $2.7\times10^{16}$ with a total efficiency of $10%$. With a spectral resolution $R=10^5$ over $300\,\mathrm{nm}$ there are about $4\times10^4$ resolution elements, each with a photon noise of about $1.2\,\mathrm{ppm}$. Over the $\mathrm{O_2}$ band (about $3\,\mathrm{nm}$, about 400 elements) the noise drops to about $0.06\,\mathrm{ppm}$, against a signal of about $0.7\,\mathrm{ppm}$, so $S/N\sim12$ per transit, if photon noise were the only noise.
 
-That condition is far from being satisfied. In practice the limits are systematic: the absorption of the observer's own atmosphere, the stability of the instrument and the spectral variability of the star. Detecting $\mathrm{O_2}$ in an Earth twin is considered feasible only with ELT-class telescopes and many transits, and only for nearby M dwarfs, whose small size makes the transit much deeper (Rodler 2014). For a Sun-like star the transit is only 84 ppm, so the requirement is expected to be more demanding (an inference, not a published result). For the real Alpha Centauri, which sees no transit, the method is not available at all.
+That condition is far from being satisfied. In practice the limits are systematic: the absorption of the observer's own atmosphere, the stability of the instrument and the spectral variability of the star. Detecting $\mathrm{O_2}$ in an Earth twin is considered feasible only with ELT-class telescopes and many transits, and only for nearby M dwarfs, whose small size makes the transit much deeper (Rodler 2014). For a Sun-like star the transit is only $84\,\mathrm{ppm}$, so the requirement is expected to be more demanding (an inference, not a published result). For the real Alpha Centauri, which sees no transit, the method is not available at all.
 
 The second route is reflected-light spectroscopy, which requires direct imaging. It needs the full contrast of the earlier sections ($\sim10^{-10}$) but only a modest spectral resolution. An ELT collects about 420 photons per second from the Earth, and HST about 2 photons per second at $m\sim24.5$, with an assumed efficiency of 0.3. Unlike the transit, this method works along the whole orbit, preferably at gibbous phase.
 
-Other clues exist, and some cautions apply. The rotation of the Earth (24 h) and the seasons (1 yr) modulate the reflected light and could reveal continents, oceans and vegetation cycles. Moreover, oxygen can also be produced without life, and its absence does not prove that life is absent: on the Earth itself $\mathrm{O_2}$ rose to significant levels only about 2.4 Gyr ago, long after life appeared.
+Other clues exist, and some cautions apply. The rotation of the Earth ($24\,\mathrm{h}$) and the seasons ($1\,\mathrm{yr}$) modulate the reflected light and could reveal continents, oceans and vegetation cycles. Moreover, oxygen can also be produced without life, and its absence does not prove that life is absent: on the Earth itself $\mathrm{O_2}$ rose to significant levels only about $2.4\,\mathrm{Gyr}$ ago, long after life appeared.
 
 ## Scientific discussion and limitations
 All the results above rest on a set of assumptions, listed here to show how far each conclusion can be trusted.
@@ -370,14 +370,14 @@ All the results above rest on a set of assumptions, listed here to show how far 
 | Observer position | Alpha Centauri barycentre values | A and B differ by tens of AU out of $2.76\times10^5\,\mathrm{AU}$; the distance of A alone differs by $0.5\%$ |
 | Albedo | Earth $0.242$–$0.367$, Moon 0.12 | the contrast is proportional to $A_g$; a factor $2$ does not change the verdict (three orders of magnitude) |
 | Phase function | Lambert | the real Earth deviates from Lambert's law; the effect was not quantified here |
-| Stellar noise | $10$–$20\,\mathrm{ppm}$ per $6.5\,\mathrm{h}$ | order of magnitude; at 5 ppm the Earth needs 1-2 transits, the Moon remains out of reach |
+| Stellar noise | $10$–$20\,\mathrm{ppm}$ per $6.5\,\mathrm{h}$ | order of magnitude; at $5\,\mathrm{ppm}$ the Earth needs $1$-$2$ transits, the Moon remains out of reach |
 | Instrument contrasts | $10^{-5}$ to $10^{-6}$; $10^{-7}$; $10^{-10}$ | orders of magnitude; requirements and design goals, not measured performance |
 | Orbits | circular | the Earth's eccentricity (0.017) changes the figures by a few percent |
 | Relative motion | uniform and rectilinear | gravitational acceleration is negligible over a few years |
 
-Further points: the script computes the contrast at full phase, which is an upper limit, since the real Alpha Centauri never sees the Earth at full phase. The noise convention for the number of transits, with $\sigma$ referred to 6.5 h and no factor $\sqrt{2}$ for the $13\,\mathrm{h}$ duration, is conservative. The windows of the mutual events are an estimate, not a precise calculation.
+Further points: the script computes the contrast at full phase, which is an upper limit, since the real Alpha Centauri never sees the Earth at full phase. The noise convention for the number of transits, with $\sigma$ referred to $6.5\,\mathrm{h}$ and no factor $\sqrt{2}$ for the $13\,\mathrm{h}$ duration, is conservative. The windows of the mutual events are an estimate, not a precise calculation.
 
-**Reproducibility.** The script `alpha_centauri.py` prints all the quantities discussed above and saves the animation `apparent_trajectory.gif`. It needs three libraries:
+**Reproducibility.** The script `alpha_centauri.py` prints the main quantities discussed above (angular scales, resolution, contrast, transit depth and duration, number of transits, ecliptic latitude, proper motion and drift, apparent trajectory) and saves the animation `apparent_trajectory.gif`. It needs three libraries:
 
 ```bash
 pip install numpy matplotlib pillow
@@ -389,11 +389,11 @@ The question is whether an observer at Alpha Centauri, with instruments similar 
 
 The Earth is resolvable, since its separation from the Sun, $747\,\mathrm{mas}$, is much larger than the resolution of HST, JWST or the ELT. It is not detectable with today's imaging, because its contrast, between $4.4\times10^{-10}$ and $6.7\times10^{-10}$, is far below the $10^{-5}$ to $10^{-6}$ reached from the ground and the $10^{-7}$ designed for Roman, and close to the $10^{-10}$ needed for imaging an Earth twin.
 
-The Moon cannot be seen. Its separation of 1.92 mas is not resolved even by the ELT, and its contrast of $1.6\times10^{-11}$ is beyond the reach of any planned instrument.
+The Moon cannot be seen. Its separation of $1.92\,\mathrm{mas}$ is not resolved even by the ELT, and its contrast of $1.6\times10^{-11}$ is beyond the reach of any planned instrument.
 
 The word "alignment" is physically meaningful only as a condition on the observer lying in the orbital plane, within $0.27^\circ$ of it, which has a probability of $0.47\%$. The real Alpha Centauri has an ecliptic latitude of $-42.6^\circ$ and never sees a transit.
 
-In the hypothetical edge-on case the Earth is detected in about three transits ($84\,\mathrm{ppm}$, 13.1 h), while the Moon needs $126$–$504$ transits, or at least 140 through the transit timing variations.
+In the hypothetical edge-on case the Earth is detected in about three transits ($84\,\mathrm{ppm}$, $13.1\,\mathrm{h}$), while the Moon needs $126$–$504$ transits, or at least 140 through the transit timing variations.
 
 The apparent trajectory of the Earth is an ellipse of $0.747''\times0.506''$ (axis ratio 0.68), covered clockwise in one year. Combined with the drift of the Sun at $3.686''\,\mathrm{yr^{-1}}$ it becomes a trochoid with loops (the Earth moves backwards for $22\%$ of the time along the long axis), and in space it is a helix of pitch $6.8\,\mathrm{AU}$.
 
