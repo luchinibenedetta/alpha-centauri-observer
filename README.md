@@ -39,11 +39,7 @@ $$m=M+5\log_{10}\left(\frac{d}{10\,\mathrm{pc}}\right)$$
 With an absolute V magnitude $M_V=4.83$ for the Sun, the Sun seen from Alpha Centauri has an apparent magnitude $m_{\odot}=0.46$, about as bright as Alpha Centauri A appears to us. This is the glare against which the Earth has to be detected.
 
 ## Angular resolution
-The first requirement for seeing two objects as separate is that the telescope can tell them apart. Because of diffraction, a point source observed through a circular aperture of diameter $D$ does not form a point in the image, but the Airy pattern
-
-$$\frac{I(\theta)}{I_0}=\left[\frac{2J_1(x)}{x}\right]^2$$
-
-where $J_1$ is the Bessel function of the first kind. The central peak is surrounded by faint rings, and the first dark ring falls at $x=3.8317$. Two equally bright sources are conventionally considered resolved when the peak of one falls on the first zero of the other, which gives the Rayleigh criterion
+The first requirement for seeing two objects as separate is that the telescope can tell them apart. Because of diffraction, a point source observed through a circular aperture of diameter $D$ does not form a point in the image, but a diffraction pattern known as the Airy pattern. It consists of a bright peak surrounded by faint rings, and the first dark ring falls at an angle of $1.22\,\lambda/D$ from the centre. Two equally bright sources are conventionally considered resolved when the peak of one falls on the first dark ring of the other, which gives the Rayleigh criterion
 
 $$\theta_{\mathrm R}=1.22\frac{\lambda}{D}$$
 
@@ -59,21 +55,16 @@ To resolve the Earth-Moon pair with a single mirror, the required diameter is
 
 $$D\geq\frac{1.22\lambda}{1.92\,\mathrm{mas}}\approx210\,\mathrm{m}\quad(\lambda=1.6\,\mu\mathrm{m})$$
 
-which exceeds the size of any telescope that exists or is under construction. An interferometer does better: for two equally bright sources of separation $s$ observed with a baseline $B$, the fringe visibility is
-
-$$V=\left|\cos\left(\frac{\pi Bs}{\lambda}\right)\right|$$
-
-which first vanishes at $s=\frac{\lambda}{2B}$. This is the conventional resolution of an interferometer, and it is the reason why long baselines are the natural route towards the Moon. Resolution, however, is only a necessary condition. The Sun-Earth pair is resolved with a wide margin and yet the Earth cannot be seen, because the light of the Sun spills over it.
+which exceeds the size of any telescope that exists or is under construction. An interferometer does better. Two telescopes separated by a baseline $B$ can distinguish two sources whose separation is of order $\frac{\lambda}{2B}$, so the resolution is set by the distance between the telescopes and not by the diameter of a single mirror. This is the reason why long baselines are the natural route towards the Moon. Resolution, however, is only a necessary condition. The Sun-Earth pair is resolved with a wide margin and yet the Earth cannot be seen, because the light of the Sun spills over it.
 
 ## Planet-star contrast and reflected light
 A planet shines almost entirely by reflected starlight, and a simple model shows how little of it reaches the observer. The planet was replaced by a Lambertian disc of radius $R$ and unit albedo, facing both the star and the observer. At the orbital distance $a$ the disc intercepts the flux $F_a=\frac{L}{4\pi a^2}$ over an area $\pi R^2$ and it re-emits that energy isotropically with a radiance $\frac{F_a}{\pi}$. At a distance $d$ the flux received from the disc is $\frac{F_aR^2}{d^2}$, while the direct flux from the star is $\frac{L}{4\pi d^2}$. 
 
-The ratio of the two is $\left(\frac{R}{a}\right)^2$, and does not depend on $d$. A real planet is described by two corrections: the geometric albedo $A_g$, and a phase function $\Phi(\alpha)$ normalised to $\Phi(0)=1$, where $\alpha$ is the phase angle, that is the angle Sun-planet-observer. The contrast, defined as the ratio between planet flux and star flux is
+The ratio of the two is $\left(\frac{R}{a}\right)^2$, and does not depend on $d$. A real planet is described by two corrections: the geometric albedo $A_g$, and a phase function $\Phi(\alpha)$ where $\alpha$ is the phase angle, that is the angle Sun-planet-observer. The phase function tells how the brightness of the planet changes as the observer sees a larger or smaller part of its illuminated hemisphere, and it is normalised so that $\Phi=1$ at full phase ($\alpha=0^\circ$). The contrast, defined as the ratio between planet flux and star flux, is
 
 $$c=\frac{F_{\mathrm{planet}}}{F_{\star}}=A_g\left(\frac{R}{a}\right)^2\Phi(\alpha)$$
 
-$$\Phi_{\mathrm{Lambert}}(\alpha)=\frac{\sin\alpha+(\pi-\alpha)\cos\alpha}{\pi}$$
-
+FOr $\Phi$ the project used the simplest model, that of a Lambertian sphere: a perfectly matte surface that scatters the incident light equally in all directions. For such a sphere the phase function can be computed exactly by adding up the light scattered by the part of the illuminated hemisphere that the observer can see, and the result is the one used by the script. The real Earth deviates from this idealisation bt an amount that will not be quantified here. The table shows how quickly the reflected light drops as the planet moves away from full phase: at quadrature ($\alpha=90^\circ$) it is already only about one third of the full-phase value, and it vanishes when the planet is between the star and the observer ($\alpha=180^\circ$).
 The Lambert phase function is an idealisation, and the real Earth deviates from it by an amount that was not quantified here. The table shows how quickly the reflected light drops as the planet moves away from full phase.
 
 | $\alpha$ | $0^\circ$ | $30^\circ$ | $42.6^\circ$ | $60^\circ$ | $90^\circ$ | $120^\circ$ | $150^\circ$ |
@@ -88,19 +79,12 @@ The Sun therefore outshines the Earth by a factor between 1.5 and 2.3 billion, a
 
 Reflected light is not the only option. The Earth also emits its own thermal radiation, and in the infrared the contrast is considerably better. With a Bond albedo $A_{\mathrm B}=0.3$ and a solar constant $S=1361\,\mathrm{W\,m^{-2}}$, the equilibrium temperature is
 
-$$T_{\mathrm{eq}}=\left[\frac{(1-A_{\mathrm B})S}{4\sigma}\right]^{1/4}=255\,\mathrm{K}$$
+$$T_{\mathrm{eq}}=\left[\frac{(1-A_{\mathrm B})S}{4\sigma_{\mathrm{SB}}}\right]^{1/4}=255\,\mathrm{K}$$
 
-At $10\,\mu\mathrm{m}$ the ratio of the Planck functions of the Earth and of the Sun is $\frac{e^{x_{\odot}}-1}{e^{x_{\oplus}}-1}$, with $x=\frac{14388}{\lambda\,[\mu\mathrm{m}]\,T\,[\mathrm K]}$, so that
-
-$$c(10\,\mu\mathrm{m})\sim\left(\frac{R_{\oplus}}{R_{\odot}}\right)^2\frac{e^{0.249}-1}{e^{5.65}-1}$$
-
+At $10\,\mu\mathrm{m}$ the thermal emission of the Earth, at $255\,\mathrm{K}$ is compared with that of the Sun, at $5772\,\mathrm{K}$. The Sun is much hotter, but as this wavelength it emits only about a thousand times more per unit area than the Earth, instead of the billions of times of the visible. Multiplying this ratio by the ratio of the areas of the two bodies, $\left(\frac{\oplus}{R_{\odot}}\right)^2$ gives a contrast of about $8\times10^{-8}$.
 This is about two orders of magnitude better than in the visible. The price is a coarser resolution, which scales with $\lambda$, but even the ELT at $10\,\mu\mathrm{m}$ ($64.5\,\mathrm{mas}$) is far below the $747\,\mathrm{mas}$ of the Sun-Earth separation. The estimate uses $T_{\mathrm{eq}}$ as if it were a brightness temperature; a real brightness temperature in an atmospheric window would change the result by a factor of order 2.
 
-The last piece of the contrast problem is the light of the star itself, diffracted by the telescope. Far from the centre of the pattern, for $x'=\frac{\theta}{\lambda/D}\gg1$, one can use the asymptotic form of the Bessel function, $J_1(x)\sim\sqrt{\frac{2}{\pi x}}\cos\left(x-\frac{3\pi}{4}\right)$, and average over the oscillations, which gives a smooth halo
-
-$$\left\langle\frac{I}{I_0}\right\rangle\sim\frac{4}{\pi^4x'^3}$$
-
-Evaluated at the position of the Earth ($747\,\mathrm{mas}$) for an ideal circular aperture with no obstruction and no atmosphere, the halo is still brighter than the planet in every case considered.
+The last piece of the contrast problem is the light of the star itself, diffracted by the telescope. Far from the centre of the pattern the rings average out into a smooth halo, whose intensity falls off as the cube of the angular distance from the star, measured in units of $\lambda/D$. Writing $x'=\frac{theta}{lambda/D}$ for this distance, the table gives you the halo at the position of the Earth ($747\,\mathrm{mas}$) for an ideal circular aperture with no obstruction and no atmosphere, the halo is still brighter than the planet in every case considered.
 
 | Telescope | $x'$ at $747\,\mathrm{mas}$ | Halo | $\mathrm{Halo}/c_{\mathrm{Earth}}$ |
 |---|---|---|---|
@@ -132,7 +116,7 @@ A few photons per second reach HST from the Earth, and hundreds reach the ELT, s
 |---|---|---|
 | Resolution | satisfied | not satisfied (any single telescope) |
 | Photons | satisfied | satisfied |
-| Contrast ($\sim5\times10^{-10}$, $\sim2\times10^{-11}$) | not satisfied today | not satisfied even for planned instruments |
+| Contrast ($\sim5\times10^{-10}$, $\1.6\times10^{-11}$) | not satisfied today | not satisfied even for planned instruments |
 
 ## Orbital geometry and the meaning of alignment
 The problem states that Earth and Alpha Centauri are "aligned". Taken literally the statement is empty: two points always lie on a line. The word acquires physical content only when the Sun is included, and there are two meaningful readings. The first is that the Sun, the Earth and the observer are collinear, which happens at a single instant per orbit with $\alpha=180^\circ$ in a transit and $\alpha=0^\circ$ in an occultation. The second, more useful, is that the observer lies close to the orbital plane of the Earth, so that the Earth can cross the solar disc. The second reading was the one adopted from there on.
@@ -149,7 +133,7 @@ so the angle $\lvert i-90^\circ\rvert$ must be smaller than $0.27^\circ=959\,\ma
 
 The observer has to lie within a band of about half a degree around the ecliptic plane. For an observer in a random direction the geometric probability is $p=\frac{R_{\odot}}{a}=0.47\%$, about one chance in 215.
 
-Alpha Centauri is not in a random direction, and its position is known. Its ecliptic latitude $\beta$ follows from the equatorial coordinates ($\alpha$, $\beta$) and the obliquity $\varepsilon=23.4393^\circ$:
+Alpha Centauri is not in a random direction, and its position is known. Its ecliptic latitude $\beta$ follows from the equatorial coordinates ($\alpha$, $\delta$) and the obliquity $\varepsilon=23.4393^\circ$:
 
 $$\sin\beta=\sin\delta\cos\varepsilon-\cos\delta\sin\varepsilon\sin\alpha\Rightarrow\quad\beta=-42.6^\circ$$
 
@@ -214,17 +198,17 @@ The comparison between signal and noise can be summarised for the two bodies, ta
 | Earth | $84\,\mathrm{ppm}$ | $4.2$–$8.4$ | $3$ |
 | Moon | $6.2\,\mathrm{ppm}$ | $0.31$–$0.62$ | $126$–$504$ |
 
-The Earth stands above the noise already in a single transit, and the three transits are only needed to confirm the period. The Moon stands below it, and can emerge only by stacking hundreds of transits. The photon budget is not the obstacle here either: the limit is the intrinsic variability of the star.
+The Earth stands above the noise already in a single transit, and three transits are enough to reach $S/N=7$ even for $\sigma=20\,\mathrm{ppm}$. The Moon stands below it, and can emerge only by stacking hundreds of transits. The photon budget is not the obstacle here either: the limit is the intrinsic variability of the star.
 
 ## Indirect detection methods
 Two further methods detect a planet without seeing it, both based on the fact that star and planet orbit their common barycentre. The star describes an orbit of radius $r=\frac{am}{M+m}$ and, by conservation of momentum, moves with speed $v_{\star}=v_{\mathrm{planet}}\frac{m}{M}$. This produces a periodic Doppler shift of the stellar lines (radial velocity method) and a periodic displacement of the star on the sky (astrometry). Both scale with the mass ratio, which is tiny for the Earth.
 
-| Planet | m/M | Radial velocity | Astrometric displacement at $1.338\,\mathrm{pc}$ |
+| Planet | $m/M$ | Radial velocity | Astrometric displacement at $1.338\,\mathrm{pc}$ |
 |---|---|---|---|
 | Earth | $3.0\times10^{-6}$ | $0.09\,\mathrm{m\,s^{-1}}$ | $2.2\,\mu\mathrm{as}$ |
 | Jupiter ($5.2\,\mathrm{AU}$) | $9.5\times10^{-4}$ | $12.5\,\mathrm{m\,s^{-1}}$ | $3.7\,\mathrm{mas}$ |
 
-An Earth twin induces $0.09\,\mathrm{m\s^{-1}}$ and $2.2\,\mu\mathrm{as}$, both far below current capabilities. Jupiter would be easily found, since $12.5\,\mathrm{m\s^{-1}}$ and $3.7\,\mathrm{mas}$ are routine for modern spectrographs and astrometry. Over its period of $11.86\,\mathrm{yr}$ it would also produce a transit of depth $1.06\%$ ($R_{\mathrm{Jupiter}}=71\,492\,\mathrm{km}$) lasting about $30\,\mathrm{h}$, though with a probability of only $\frac{R_{\odot}}{a_{\mathrm{Jupiter}}}=0.09\%$. The Sun-Jupiter barycentre lies just outside the Sun, at $1.07\,R_{\odot}$ from its centre. In practice, an observer at Alpha Centauri would learn of the existence of the Solar System through Jupiter before detecting the Earth.
+An Earth twin induces $0.09\,\mathrm{m\s^{-1}}$ and $2.2\,\mu\mathrm{as}$, both far below current capabilities. Jupiter would be easily found, since $12.5\,\mathrm{m\,s^{-1}}$ and $3.7\,\mathrm{mas}$ are routine for modern spectrographs and astrometry. Over its period of $11.86\,\mathrm{yr}$ it would also produce a transit of depth $1.06\%$ ($R_{\mathrm{Jupiter}}=71\,492\,\mathrm{km}$) lasting about $33\,\mathrm{h}$, though with a probability of only $\frac{R_{\odot}}{a_{\mathrm{Jupiter}}}=0.09\%$. The Sun-Jupiter barycentre lies just outside the Sun, at $1.07\,R_{\odot}$ from its centre. In practice, an observer at Alpha Centauri would learn of the existence of the Solar System through Jupiter before detecting the Earth.
 
 ## The Earth-Moon system
 The Moon is the hardest object of the problem for three reasons that add up: it is very close to the Earth ($1.92\,\mathrm{mas}$), it is small, and it is dark. Each method fails in a different way.
@@ -239,13 +223,7 @@ from the centre of the Earth. As the Earth swings back and forth along its orbit
 
 $$\Delta t_{\max}=\frac{r_{\mathrm b}}{v}=157\,\mathrm{s}\sim2.6\,\mathrm{min}$$
 
-This is the transit timing variation (TTV). The difficulty is the precision with which the time of a single transit can be measured. A standard approximation (Carter 2008) gives 
-
-$$\sigma_t\sim\frac{T}{Q}\sqrt{\frac{\tau}{2T}}$$
-
-where $Q$ is the total signal-to-noise ratio of the transit. With $T=780\,\mathrm{min}$, $\tau=7\,\mathrm{min}$ and $Q=6$–$12$, $\sigma_t$ is $4.4$–$8.8\,\mathrm{min}$, larger than the $2.6\,\mathrm{min}$ signal. Detecting a sinusoid of amplitude $A$ at $S/N=5$ then requires
-
-$$N\sim2\left(\frac{5\sigma_t}{A}\right)^2\sim140\text{–}570\,\mathrm{transits}$$
+This is the transit timing variation (TTV). The difficulty is the precision with which the time of a single transit can be measured. A standard approximation (Carter 2008) shows that the timing error grows with the geometric mean of the transt duration $T$ and the ingress time $\tau$, and shrinks in proportion to the total signal-to-noise ratio $Q$ of the transit. With $T=780\,\mathrm{min}$,$\tau=7\,\mathrm{min}$ and $Q=6$-$12$, the timing error of a single transit is $4.4$-$8.8\,\mathrm{min}$, larger than the $2.6\,\mathrm{min}$ signal. Detecting a sinusoidal shift of this amplitude at $S/N=5$ therefore requires averaging over about $140$ - $570$ transits, since the uncertainty falls only as the square root of their number.
 
 Sampling a $27.32\,\mathrm{d}$ oscillation once a year also causes aliasing ($\frac{365.25}{27.32}=13.37\,\mathrm{cycles\,yr^{-1}}$). The transit duration variation (TDV) is smaller still, about $\pm20\,\mathrm{s}$.
 
@@ -254,9 +232,9 @@ Finally, mutual events, in which the Moon passes in front of or behind the Earth
 | Method | Signal | Required | Verdict |
 |---|---|---|---|
 | Moon transit | $6.2\,\mathrm{ppm}$ | $126$–$504\,\mathrm{transits}$ | not feasible |
-| Earth TTV | $157\,\mathrm{s} | $\sim140$–$570\,\mathrm{transits}$ | not feasible |
+| Earth TTV | $157\,\mathrm{s}$ | $\sim140$–$570\,\mathrm{transits}$ | not feasible |
 | Reflected light | $1.6\times10^{-11}$ | contrast $10^{-11}$ at $1.92\,\mathrm{mas}$ | not feasible today |
-| Mutual events | $1.92\,\mathrm{mas}$ | windows of $1.4\,\mathrm{yr}$ | not feasible today |
+| Mutual events | $\sim4\times10^{-11}$ of the solar flux | windows of $1.4\,\mathrm{yr}$ | not feasible today |
 
 ## Photometric detection and phase-dependent observations
 A natural hypothesis is that photometric variations during transits, combined with albedo and illumination phase, make it possible to see the Moon as well. It was split into three claims and each was tested.
@@ -321,10 +299,7 @@ y(t)&=\mu_yt-b_{\mathrm{app}}\sin(\omega t)
 \end{aligned}
 $$
 
-The shape depends on which of the two motions is faster. Differentiating, $\frac{dx}{dt}=\mu_x-a_{\mathrm{app}}\omega\sin(\omega t)$, so the velocity along the long axis changes sign whenever the orbital speed $a_{\mathrm{app}}\omega=4.69\,\mathrm{arcsec\,yr^{-1}}$ exceeds the drift speed $\mu_x=3.58\,\mathrm{arcsec\,yr^{-1}}$, which is the case here. In those intervals the Earth appears to move backwards and the path forms loops. The fraction of the time spent in retrograde motion is
-
-$$f=\frac{1}{\pi}\arccos\left(\frac{\mu_x}{a_{\mathrm{app}}\omega}\right)=22\%$$
-
+The shape depends on which of the two motions is faster. The velocity along the long axis is the drift speed $\mu_x=3.58\,\mathrm{arcsec\,yr^{-1}}$ plus the projected orbital velocity, which oscillates between $-a_{\mathrm{app}}\omega$ and $+a_{\mathrm{app}}\omega$, with $a_{\mathrm{app}}\omega=4.69\,\mathrm{arcsec\yr^{-1}}$. Whenever the orbital speed exceeds the drift speed, as is the case here, the velocity along the long axis changes sign during part of the orbit. In those intervals the Earth appears to move backwards and the path forms loops. Continuing the part of each year in which this happens, the Earth is in retrograde motion for about $22\%$ of the time, a little more tha a fifth of a year.
 This fraction depends on the axis along which it is measured. Measured along the direction of the drift itself, the amplitude of the apparent orbital velocity is $2\pi\sqrt{a_{\mathrm{app}}^2\cos^2\gamma+b_{\mathrm{app}}^2\sin^2\gamma}=4.62\,\mathrm{arcsec\,yr^{-1}}$, which exceeds $\mu$, with $\gamma=13.6^\circ$, and the fraction becomes $20.6\%$. Both values are correct and differ only in the definition of "backwards". The visual effect, shown in the animation below, is a series of loops stretched along the direction of the drift.
 
 ![Apparent trajectory of the Earth seen from Alpha Centauri](apparent_trajectory.gif)
@@ -333,7 +308,7 @@ The apparent path is the projection of a real three-dimensional motion. In the f
 
 $$p=v_{\mathrm{tot}}\,(1\,\mathrm{yr})=32.3\,\mathrm{km\,s^{-1}}\times3.156\times10^7\,\mathrm{s}=6.8\,\mathrm{AU}$$
 
-The orbit lies in the ecliptic, and the velocity of the Sun makes an angle $\psi=70.0^\circ$ with the ecliptic pole. The cross-section of the helix in the plane perpendicular to the velocity is therefore not a circle but an ellipse with semi-axes $1\,\mathrm{AU}$ and $|\cos\psi|\,\mathrm{AU}=0.34\,\mathrm{AU}$.
+The orbit lies in the ecliptic, and the velocity of the Sun is inclined by $70^\circ$ with respect to the ecliptic pole. For this reason the helix is not circular when seen along the direction of motion: its cross-section is a flattened ellipse, with semi-axes $1\,\mathrm{AU}$ and $|\cos\psi|\,\mathrm{AU}=0.34\,\mathrm{AU}$.
 
 The Moon adds a small effect: the Earth also revolves around the Earth-Moon barycentre with an amplitude of $4670\,\mathrm{km}$, which seen from Alpha Centauri corresponds to about $23\,\mu\mathrm{as}$. This wobble is about $3\times10^4$ times smaller than the annual apparent orbit and is not measurable.
 
@@ -354,7 +329,7 @@ $$
 
 For $\Delta h$ equal to one scale height ($7.3\,\mathrm{km}$) the signal is $0.19\,\mathrm{ppm}$. For the strongest $\mathrm{O_2}$ absorption, whose effective height is about $27\,\mathrm{km}$ (Bétrémieux & Kaltenegger 2013), it is about $0.7\,\mathrm{ppm}$. Refraction in the lower atmosphere further prevents the deepest layers from being probed.
 
-To see whether such a signal is within reach, an idealised estimate was made for an ELT limited only by photon noise. The flux of the Sun is about $5.8\times10^{12}\,\mathrm{photons\,s^{-1}}$, so one transit of $13\,\mathrm{h}$ collects about $2.7\times10^{17}$ photons, or about $2.7\times10^{16}$ with a total efficiency of $10%$. With a spectral resolution $R=10^5$ over $300\,\mathrm{nm}$ there are about $4\times10^4$ resolution elements, each with a photon noise of about $1.2\,\mathrm{ppm}$. Over the $\mathrm{O_2}$ band (about $3\,\mathrm{nm}$, about 400 elements) the noise drops to about $0.06\,\mathrm{ppm}$, against a signal of about $0.7\,\mathrm{ppm}$, so $S/N\sim12$ per transit, if photon noise were the only noise.
+To see whether such a signal is within reach, an idealised estimate was made for an ELT limited only by photon noise. The flux of the Sun is about $5.8\times10^{12}\,\mathrm{photons\,s^{-1}}$, so one transit of $13\,\mathrm{h}$ collects about $2.7\times10^{17}$ photons, or about $2.7\times10^{16}$ with a total efficiency of $10\%$. With a spectral resolution $R=10^5$ over $300\,\mathrm{nm}$ there are about $4\times10^4$ resolution elements, each with a photon noise of about $1.2\,\mathrm{ppm}$. Over the $\mathrm{O_2}$ band (about $3\,\mathrm{nm}$, about 400 elements) the noise drops to about $0.06\,\mathrm{ppm}$, against a signal of about $0.7\,\mathrm{ppm}$, so $S/N\sim12$ per transit, if photon noise were the only noise.
 
 That condition is far from being satisfied. In practice the limits are systematic: the absorption of the observer's own atmosphere, the stability of the instrument and the spectral variability of the star. Detecting $\mathrm{O_2}$ in an Earth twin is considered feasible only with ELT-class telescopes and many transits, and only for nearby M dwarfs, whose small size makes the transit much deeper (Rodler 2014). For a Sun-like star the transit is only $84\,\mathrm{ppm}$, so the requirement is expected to be more demanding (an inference, not a published result). For the real Alpha Centauri, which sees no transit, the method is not available at all.
 
@@ -367,10 +342,10 @@ All the results above rest on a set of assumptions, listed here to show how far 
 
 | Assumption | Value | Effect of a change |
 |---|---|---|
-| Observer position | Alpha Centauri barycentre values | A and B differ by tens of AU out of $2.76\times10^5\,\mathrm{AU}$; the distance of A alone differs by $0.5\%$ |
-| Albedo | Earth $0.242$–$0.367$, Moon 0.12 | the contrast is proportional to $A_g$; a factor $2$ does not change the verdict (three orders of magnitude) |
+| Observer position | Alpha Centauri barycentre values | A and B differ by tens of AU out of $2.76\times10^5\,\mathrm{AU}$; A and B differ by tens of AU out of $2.76\times10^5\,\mathrm{AU}$ |
+| Albedo | Earth $0.242$ – $0.367$, Moon 0.12 | the contrast is proportional to $A_g$; a factor $2$ does not change the verdict (three orders of magnitude) |
 | Phase function | Lambert | the real Earth deviates from Lambert's law; the effect was not quantified here |
-| Stellar noise | $10$–$20\,\mathrm{ppm}$ per $6.5\,\mathrm{h}$ | order of magnitude; at $5\,\mathrm{ppm}$ the Earth needs $1$-$2$ transits, the Moon remains out of reach |
+| Stellar noise | $10$ – $20\,\mathrm{ppm}$ per $6.5\,\mathrm{h}$ | order of magnitude; at $5\,\mathrm{ppm}$ a single Earth transit is already above $S/N=7$, while the Moon would still need about $31$ transits |
 | Instrument contrasts | $10^{-5}$ to $10^{-6}$; $10^{-7}$; $10^{-10}$ | orders of magnitude; requirements and design goals, not measured performance |
 | Orbits | circular | the Earth's eccentricity (0.017) changes the figures by a few percent |
 | Relative motion | uniform and rectilinear | gravitational acceleration is negligible over a few years |
