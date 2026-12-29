@@ -223,7 +223,7 @@ from the centre of the Earth. As the Earth swings back and forth along its orbit
 
 $$\Delta t_{\max}=\frac{r_{\mathrm b}}{v}=157\,\mathrm{s}\sim2.6\,\mathrm{min}$$
 
-This is the transit timing variation (TTV). The difficulty is the precision with which the time of a single transit can be measured. A standard approximation (Carter 2008) shows that the timing error grows with the geometric mean of the transt duration $T$ and the ingress time $\tau$, and shrinks in proportion to the total signal-to-noise ratio $Q$ of the transit. With $T=780\,\mathrm{min}$,$\tau=7\,\mathrm{min}$ and $Q=6$-$12$, the timing error of a single transit is $4.4$-$8.8\,\mathrm{min}$, larger than the $2.6\,\mathrm{min}$ signal. Detecting a sinusoidal shift of this amplitude at $S/N=5$ therefore requires averaging over about $140$ - $570$ transits, since the uncertainty falls only as the square root of their number.
+This is the transit timing variation (TTV). The difficulty is the precision with which the time of a single transit can be measured. A standard approximation (Carter 2008) shows that the timing error grows with the geometric mean of the transt duration $T$ and the ingress time $\tau$, and shrinks in proportion to the total signal-to-noise ratio $Q$ of the transit. With $T=780\,\mathrm{min}$,$\tau=7\,\mathrm{min}$ and $Q=6$-$12$, the timing error of a single transit is $4.4$-$8.8\,\mathrm{min}$, larger than the $2.6\,\mathrm{min}$ signal. Detecting a sinusoidal shift of this amplitude at $S/N=5$ therefore requires averaging over about $140$-$570$ transits, since the uncertainty falls only as the square root of their number.
 
 Sampling a $27.32\,\mathrm{d}$ oscillation once a year also causes aliasing ($\frac{365.25}{27.32}=13.37\,\mathrm{cycles\,yr^{-1}}$). The transit duration variation (TDV) is smaller still, about $\pm20\,\mathrm{s}$.
 
@@ -252,7 +252,6 @@ The second claim is that albedo and reflected light reveal the Moon. In principl
 | Moon reflected light (full phase) | $1.6\times10^{-5}\,\mathrm{ppm}$ |
 
 against a noise of $10$–$20\,\mathrm{ppm}$. The reflected light of the Moon is six orders of magnitude below the noise, and that of the Earth about four, so total-light photometry cannot isolate it. Only direct imaging, with a contrast of $10^{-11}$ at $1.92\,\mathrm{mas}$, could separate the Moon from the Earth, and that is out of reach.
-
 The third claim is that the Earth should be observed when it is best illuminated. The illuminated fraction is $k=\frac{1+\cos\alpha}{2}$ and the separation from the Sun is $s=a\sin\alpha$, so a well illuminated planet ($\alpha\to0^\circ$) is also close to the Sun ($s\to0$), and the two requirements work against each other. During a transit, at $\alpha=180^\circ$, the Earth shows its night side, and the signal is the *shadow* of the planet on the star, not reflected light.
 
 | $\alpha$ | $30^\circ$ | $60^\circ$ | $90^\circ$ | $120^\circ$ | $150^\circ$ |
@@ -336,6 +335,25 @@ That condition is far from being satisfied. In practice the limits are systemati
 The second route is reflected-light spectroscopy, which requires direct imaging. It needs the full contrast of the earlier sections ($\sim10^{-10}$) but only a modest spectral resolution. An ELT collects about 420 photons per second from the Earth, and HST about 2 photons per second at $m\sim24.5$, with an assumed efficiency of 0.3. Unlike the transit, this method works along the whole orbit, preferably at gibbous phase.
 
 Other clues exist, and some cautions apply. The rotation of the Earth ($24\,\mathrm{h}$) and the seasons ($1\,\mathrm{yr}$) modulate the reflected light and could reveal continents, oceans and vegetation cycles. Moreover, oxygen can also be produced without life, and its absence does not prove that life is absent: on the Earth itself $\mathrm{O_2}$ rose to significant levels only about $2.4\,\mathrm{Gyr}$ ago, long after life appeared.
+
+## From a thought experiment to a real search
+The question of this problem can be turned around. The same method that fails for the real Alpha Centauri works for any star whose planetary system happens to be seen edge-on, and this is how most known exoplanets were found. The numbers of the previous sections show what such a search requires. For a Sun-like star an Earth transit is only $84\,\mathrm{ppm}$ deep and the geometric probability of the alignment is $0.47\%$. If a fraction $\eta$ of the stars had an Earth twin, about $\frac{1}{\eta p}$ stars would have to be monitored to find one transit, with $p=0.47%$, and each of them for at least two years, since the Earth transits once per year and three transits are needed to confirm the period.
+
+A smaller star changes all these numbers in the right direction. For a planet to receive the same flux as the Earth, its distance has to scale as $a=sqrt{L/L_{\odot}}\ \mathrm{AU}$, so the habitable zone of a faint star is much closer to it. As an illustration, take an M dwarf of $0.3\,R_{\odot}$ and whose habitable zone lies at about $0.1\,\mathrm{AU}$. Kepler's third law gives a period of about $21\,\mathrm{d}$, the orbit speed $v=sqrt{GM/a}$ rises to about $52\,\mathr,{km\s^{-1}}$, probability as $\frac{R_{\star}}{a}$, so both increase. The transmission signal of an atmosphere, $\frac{2R_{\oplus}\Delta h}{R_{\star}^2}$, grows with the same factor as the depth.
+
+| Quantity | Sun-like star | M dwarf (illustrative) |
+|---|---|---|
+| Distance for Earth-like irradiation |  $1\,\mathrm{AU}$ | $\sim0.1\,\mathrm{AU}$ |
+| Orbital period | $1\,\mathrm{yr}$ | $\sim21\,\mathrm{d}$ |
+| Transit duration | $13.1\,\mathrm{h}$ | $\sim2.3\,\mathrm{h}$ |
+| Transit depth | $84\,\mathrm{ppm}$ | $\sim2.3\,\mathrm{h}$ |
+| Probability of the alignment | $0.47\%$ | $\sim1.4\%$ |
+| Time to observe three transits | $\sim2\,\mathrm{yr}$ | $\sim6\,\mathrm{weeks}$ |
+| $\delta/\sigma$ in one transit ($\sigma=10$-$20\,\mathrm{ppm}$) | $4.2$-$8.4$ | $\sim47$-$93$ |
+| Signal of the $\mathrm{O_2}$ band ($\Delta h\approx27\,\mathrm{km}$) | $\sim0.7\,\mathrm{ppm}$ | $\sim8\,\mathrm{ppm}$ |
+| Habitable-zone example | M dwarf of $0.3\,R_{\odot}$,$0.3\,M_$3400\,\mathrm{K}$, planet at $0.1\,\mathrm{AU}$ | illustrative order of magnitude; the noise of the Sun-like star does not carry over |
+
+The comparison has limits. The noise of $10$-$20\,\mathrm{ppm}$ on $6.5\,\mathrm{h}$ was derived for Sun-like stars and cannot simply be carried over to a trnsit of $2.3\,\mathrm{h}$ around an active M dwarf. Moreover, such a star is intrinsically faint, so its photon is no longer negligible, which reserves the conclusion of the section on noise: for these targets the size of the telescope matters again. The M dwarf is therefore a favourable case rather than an easy one. What the observer at Alpha Centauri cannot do for Earth, we can try to do for the stars closest to us, and the numbers above explain why such searches concentrate on small stars.
 
 ## Scientific discussion and limitations
 All the results above rest on a set of assumptions, listed here to show how far each conclusion can be trusted.
